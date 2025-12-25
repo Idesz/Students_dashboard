@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Student Dashboard</h1>
+    </header>
+    <nav>
+        <ul>
+            <li><a href="#courses">Courses</a></li>
+            <li><a href="#assignments">Assignments</a></li>
+            <li><a href="#exams">Exams</a></li>
+            <li><a href="#schedule">Schedule</a></li>
+            <li><a href="#notes">Notes</a></li>
+        </ul>
+    </nav>
+    <main>
+        <section id="courses">
+            <h2>My Courses</h2>
+            <div class="course-grid">
+                <div class="course-card">
+                    <h3>Introduction to Psychology</h3>
+                    <p>PSYC 101</p>
+                    <p>Prof. Smith</p>
+                </div>
+                <div class="course-card">
+                    <h3>Calculus I</h3>
+                    <p>MATH 150</p>
+                    <p>Dr. Jones</p>
+                </div>
+                <div class="course-card">
+                    <h3>World History</h3>
+                    <p>HIST 110</p>
+                    <p>Dr. Evans</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="assignments">
+            <h2>Upcoming Assignments</h2>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Course</th>
+                        <th>Assignment</th>
+                        <th>Due Date</th>
+                        <th>Status</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>PSYC 101</td>
+                        <td>Chapter 5 Reading Quiz</td>
+                        <td>2025-10-26</td>
+                        <td>Not Started</td>
+                    </tr>
+                    <tr>
+                        <td>MATH 150</td>
+                        <td>Problem Set 3</td>
+                        <td>2025-10-28</td>
+                        <td>In Progress</td>
+                    </tr>
+                    <tr>
+                        <td>HIST 110</td>
+                        <td>Essay Outline</td>
+                        <td>2025-11-02</td>
+                        <td>Completed</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="exams">
+            <h2>Exams</h2>
+             <table>
+                <thead>
+                    <tr>
+                        <th>Course</th>
+                        <th>Exam</th>
+                        <th>Date</th>
+                        <th>Time</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>PSYC 101</td>
+                        <td>Midterm Exam</td>
+                        <td>2025-11-15</td>
+                        <td>10:00 AM</td>
+                    </tr>
+                    <tr>
+                        <td>MATH 150</td>
+                        <td>Final Exam</td>
+                        <td>2025-12-10</td>
+                        <td>2:00 PM</td>
+                    </tr>
+                </tbody>
+            </table>
+        </section>
+
+        <section id="schedule">
+            <h2>Weekly Schedule</h2>
+            <div class="schedule-view">
+                <!-- A more complex schedule component would go here -->
+                <p>Schedule view will be implemented here.</p>
+            </div>
+        </section>
+
+        <section id="notes">
+            <h2>Quick Notes</h2>
+            <div class="notes-grid">
+                <div class="note-card">
+                    <h3>Thesis Ideas</h3>
+                    <p>Remember to brainstorm topics for the history essay. Focus on the Roman Empire.</p>
+                </div>
+                <div class="note-card">
+                    <h3>Study Group</h3>
+                    <p>Math study group meeting on Wednesday at 6 PM in the library.</p>
+                </div>
+            </div>
+        </section>
+    </main>
+    <footer>
+        <p>&copy; 2025 Student Dashboard</p>
+    </footer>
+    <script src="script.js"></script>
+</body>
+</html>
